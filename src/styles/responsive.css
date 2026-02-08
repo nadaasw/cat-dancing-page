@@ -1,0 +1,167 @@
+/* Responsive Design */
+
+/* Mobile First - Base styles (320px and up) */
+.app {
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+.dancing-cat-container {
+  padding: 1rem;
+  gap: 2rem;
+}
+
+.cat-wrapper {
+  width: 150px;
+  height: 150px;
+}
+
+.control-button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  min-width: 180px;
+}
+
+/* Tablet (768px and up) */
+@media (min-width: 768px) {
+  .app {
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .dancing-cat-container {
+    padding: 1.5rem;
+    gap: 2.5rem;
+  }
+
+  .cat-wrapper {
+    width: 180px;
+    height: 180px;
+  }
+
+  .control-button {
+    padding: 0.9rem 1.8rem;
+    font-size: 1.1rem;
+    min-width: 190px;
+  }
+}
+
+/* Desktop (1024px and up) */
+@media (min-width: 1024px) {
+  .app {
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  .dancing-cat-container {
+    padding: 2rem;
+    gap: 3rem;
+  }
+
+  .cat-wrapper {
+    width: 200px;
+    height: 200px;
+  }
+
+  .control-button {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    min-width: 200px;
+  }
+}
+
+/* Large Desktop (1440px and up) */
+@media (min-width: 1440px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+
+  .cat-wrapper {
+    width: 250px;
+    height: 250px;
+  }
+
+  .control-button {
+    padding: 1.2rem 2.5rem;
+    font-size: 1.3rem;
+    min-width: 220px;
+  }
+}
+
+/* Landscape Mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+  .dancing-cat-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .cat-wrapper {
+    width: 120px;
+    height: 120px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+}
+
+/* Touch Device Support */
+@media (hover: none) and (pointer: coarse) {
+  .control-button {
+    padding: 1.2rem 2rem;
+    font-size: 1.1rem;
+    min-height: 48px; /* Minimum touch target size */
+  }
+
+  .control-button:active {
+    transform: scale(0.95);
+  }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .cat-image {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  .dancing {
+    animation: none !important;
+  }
+
+  .control-button {
+    transition: none;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-color: #ffffff;
+  }
+}
+
+/* Light Mode Support */
+@media (prefers-color-scheme: light) {
+  :root {
+    --text-color: #ffffff;
+  }
+
+  body {
+    background: var(--background);
+  }
+}

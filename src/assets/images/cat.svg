@@ -1,0 +1,54 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cat Body -->
+  <ellipse cx="100" cy="120" rx="45" ry="55" fill="#FF9A56"/>
+
+  <!-- Cat Head -->
+  <circle cx="100" cy="70" r="35" fill="#FF9A56"/>
+
+  <!-- Left Ear -->
+  <path d="M 75 50 L 65 25 L 85 45 Z" fill="#FF9A56"/>
+  <path d="M 75 50 L 70 32 L 83 46 Z" fill="#FFB380"/>
+
+  <!-- Right Ear -->
+  <path d="M 125 50 L 135 25 L 115 45 Z" fill="#FF9A56"/>
+  <path d="M 125 50 L 130 32 L 117 46 Z" fill="#FFB380"/>
+
+  <!-- Left Eye -->
+  <ellipse cx="88" cy="68" rx="6" ry="10" fill="#2C3E50"/>
+  <circle cx="88" cy="65" r="2" fill="white"/>
+
+  <!-- Right Eye -->
+  <ellipse cx="112" cy="68" rx="6" ry="10" fill="#2C3E50"/>
+  <circle cx="112" cy="65" r="2" fill="white"/>
+
+  <!-- Nose -->
+  <path d="M 100 78 L 97 82 L 103 82 Z" fill="#E67E50"/>
+
+  <!-- Mouth -->
+  <path d="M 100 82 Q 95 85 92 83" stroke="#2C3E50" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M 100 82 Q 105 85 108 83" stroke="#2C3E50" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Whiskers Left -->
+  <line x1="70" y1="72" x2="45" y2="68" stroke="#2C3E50" stroke-width="1"/>
+  <line x1="70" y1="76" x2="45" y2="76" stroke="#2C3E50" stroke-width="1"/>
+  <line x1="70" y1="80" x2="45" y2="84" stroke="#2C3E50" stroke-width="1"/>
+
+  <!-- Whiskers Right -->
+  <line x1="130" y1="72" x2="155" y2="68" stroke="#2C3E50" stroke-width="1"/>
+  <line x1="130" y1="76" x2="155" y2="76" stroke="#2C3E50" stroke-width="1"/>
+  <line x1="130" y1="80" x2="155" y2="84" stroke="#2C3E50" stroke-width="1"/>
+
+  <!-- Front Legs -->
+  <rect x="85" y="160" width="10" height="30" rx="5" fill="#FF9A56"/>
+  <rect x="105" y="160" width="10" height="30" rx="5" fill="#FF9A56"/>
+
+  <!-- Paws -->
+  <ellipse cx="90" cy="190" rx="7" ry="4" fill="#E67E50"/>
+  <ellipse cx="110" cy="190" rx="7" ry="4" fill="#E67E50"/>
+
+  <!-- Tail -->
+  <path d="M 140 130 Q 165 120 170 95 Q 173 80 165 75" stroke="#FF9A56" stroke-width="12" fill="none" stroke-linecap="round"/>
+
+  <!-- Belly Spot -->
+  <ellipse cx="100" cy="140" rx="25" ry="30" fill="#FFB380" opacity="0.6"/>
+</svg>

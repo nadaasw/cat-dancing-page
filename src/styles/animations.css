@@ -1,0 +1,106 @@
+/* Dancing Animations */
+
+@keyframes dance-jump {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  25% {
+    transform: translateY(-30px) scale(1.05, 0.95);
+  }
+  50% {
+    transform: translateY(0) scale(1);
+  }
+  75% {
+    transform: translateY(-20px) scale(1.03, 0.97);
+  }
+}
+
+@keyframes dance-wiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes dance-sway {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px);
+  }
+}
+
+@keyframes dance-spin {
+  0% {
+    transform: rotateY(0deg);
+  }
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes dance-bounce {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(1.1);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    filter: drop-shadow(0 10px 20px rgba(255, 154, 86, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 15px 30px rgba(255, 154, 86, 0.6));
+  }
+}
+
+@keyframes rainbow-rotate {
+  0% {
+    filter: drop-shadow(0 10px 20px rgba(255, 0, 0, 0.4)) hue-rotate(0deg);
+  }
+  25% {
+    filter: drop-shadow(0 10px 20px rgba(0, 255, 0, 0.4)) hue-rotate(90deg);
+  }
+  50% {
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 255, 0.4)) hue-rotate(180deg);
+  }
+  75% {
+    filter: drop-shadow(0 10px 20px rgba(255, 255, 0, 0.4)) hue-rotate(270deg);
+  }
+  100% {
+    filter: drop-shadow(0 10px 20px rgba(255, 0, 0, 0.4)) hue-rotate(360deg);
+  }
+}
+
+/* Apply animations */
+.dancing {
+  animation:
+    dance-jump 1s ease-in-out infinite,
+    dance-wiggle 0.5s ease-in-out infinite,
+    rainbow-rotate 3s linear infinite;
+  will-change: transform, filter;
+}
+
+/* Alternative dance styles */
+.dancing.style-spin {
+  animation:
+    dance-spin 2s linear infinite,
+    dance-bounce 0.8s ease-in-out infinite,
+    pulse-glow 1.5s ease-in-out infinite;
+}
+
+.dancing.style-sway {
+  animation:
+    dance-sway 1.2s ease-in-out infinite,
+    dance-wiggle 0.6s ease-in-out infinite,
+    pulse-glow 2s ease-in-out infinite;
+}
